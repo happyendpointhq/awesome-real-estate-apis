@@ -170,7 +170,7 @@ The most fragmented market in the world, and the most expensive to serve.
 
 ### Italy
 
-- [Zornade API](https://api.zornade.com) - Cadastral, risk, solar and valuation data for all Italian properties. Free tier (10,000 requests/hour); also available as an MCP server for AI assistants at https://mcp.zornade.com/mcp.
+- [Zornade API](https://api.zornade.com) - Cadastral, risk, solar and valuation data for every Italian parcel, from official sources (Agenzia delle Entrate, ISPRA, OMI, ISTAT) and OpenStreetMap. Free tier (10,000 requests/hour), requires API key; MCP server at https://mcp.zornade.com.
 
 ---
 

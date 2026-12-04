@@ -232,6 +232,7 @@ changes often.
 
 - [Bright Data](https://brightdata.com/) - Largest proxy network with hundreds of pre-built scrapers. Residential proxies around $10.50/GB. Best for heavily protected targets at scale.
 - [Apify](https://apify.com/) - Marketplace of community and first-party scrapers, including many property portals. Per-compute-unit or per-result pricing depending on the actor.
+- [Happy Endpoint Apify actors](https://github.com/happyendpointhq/happyendpoint-apify-actors) - Our own no-code actors on Apify for Redfin, Realtor.com, Rent.com, Idealista, Bayut, Property Finder, Wasalt, Yad2, 28Hse, 99.co and other portals, listed by platform. Pricing per actor on Apify.
 - [Oxylabs](https://oxylabs.io/) - Residential proxies from around $8/GB, Web Scraper API from around $49/month.
 - [ScraperAPI](https://www.scraperapi.com/) - Simple proxy and rendering API, from around $49/month for 100k credits. Cheapest for low volume on a single target.
 - [Zyte](https://www.zyte.com/) - Pay-as-you-go with difficulty tiers. Good rates on easy sites, expensive on hard ones.

@@ -265,6 +265,7 @@ Bulk files, for analysis rather than live queries.
 - [Dubai Pulse DLD transactions](https://www.dubaipulse.gov.ae/data/dld-transactions/dld_transactions-open) - Free, complete Dubai transaction history.
 - [Kaggle real estate datasets](https://www.kaggle.com/datasets?search=real+estate) - Mixed quality, often stale, but useful for prototyping and teaching.
 - [Zillow Research Data](https://www.zillow.com/research/data/) - Free aggregate US indices such as ZHVI and ZORI. Not listing-level, but genuinely useful and genuinely free.
+- [US Sheriff Sale Statistics](https://github.com/blureshot/us-sheriff-sale-statistics) - Free county-level aggregates of open US sheriff sale listings (counts, median upset prices, postponement rates) for 37 counties. A dated snapshot, CC BY 4.0.
 - [Happy Endpoint datasets](https://happyendpoint.com/datasets) - Bulk snapshots for the covered portals, with free samples that share the paid schema.
 
 ---

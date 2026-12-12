@@ -165,6 +165,7 @@ The most fragmented market in the world, and the most expensive to serve.
 
 ### Elsewhere
 
+- [PolandRent API](https://polandrent.com/api) - Free, keyless CC BY 4.0 dated Polish asking-rent aggregates by city, district and room count, with medians, fitted quartiles and sample sizes. Selected portal coverage; not signed rents, all-in costs or available-property inventory.
 - [Njuskalo API (Happy Endpoint)](https://happyendpoint.com/library/njuskalo-api) - Croatia's dominant classifieds site, including property.
 - [Cian API (Happy Endpoint)](https://github.com/happyendpointhq/cian-api) - Russian property listings with asking-price history, market estimates and new-build complexes. Runnable examples in the repo.
 - [ImmoScout24](https://api.immobilienscout24.de/) - Germany's largest portal. Partner API, restricted access.

@@ -196,6 +196,7 @@ prices on under-construction stock can diverge a long way from recorded sales.
 
 - [99co API (Happy Endpoint)](https://github.com/happyendpointhq/99co-api) - Singapore condo, HDB and landed listings, new launches and transactions. Runnable examples in the repo.
 - [Suumo API (Happy Endpoint)](https://happyendpoint.com/library/suumo-api) - Japan's largest property portal.
+- [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer) - Free 1,000-record sample and browser demo of official MLIT (Japan Ministry of Land) condo transaction prices for Tokyo's 23 wards, 2021-2026 Q2; past transactions, not asking prices. Paid full dataset (78,601 records, $9.99 one-time) sold by the submitter.
 - [URA Data Service](https://eservice.ura.gov.sg/maps/api/) - Singapore Urban Redevelopment Authority. Free official API covering private residential transactions. Register for an access key at the [registration page](https://eservice.ura.gov.sg/maps/api/reg.html). Excellent and underused.
 - [HDB resale prices](https://data.gov.sg/collections/189/view) - Singapore public housing resale transactions, free and complete. Singapore is arguably the best-served market in the world for open property data.
 - [Domain API](https://developer.domain.com.au/) - Australian listings. Self-serve with a free tier, which is rare among portal APIs.

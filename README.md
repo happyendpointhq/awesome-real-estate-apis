@@ -143,6 +143,7 @@ The most fragmented market in the world, and the most expensive to serve.
 - [HM Land Registry Price Paid](https://landregistry.data.gov.uk/app/ppd/) - Free, official, sold prices. Start here.
 - [PropertyData](https://propertydata.co.uk/) - UK market analytics API covering prices, rents, yields, and planning. Self-serve.
 - [Homedata](https://homedata.co.uk/) - Aggregates HM Land Registry, EPC, flood risk, council tax bands, and UPRN into one normalised API. Free tier available. A good example of the "stitch together the open data for you" model.
+- [Baywick](https://www.baywick.co.uk/openapi.json) - HM Land Registry sold prices summarised by postcode district for England and Wales. Pay per call in USDC over x402 ($0.03 to $0.05), with no account or key. District level only, so not a source of individual sale records. A separate read-only [MCP server](https://www.baywick.co.uk/developers/mcp/) is free.
 - [Rightmove API (Happy Endpoint)](https://happyendpoint.com/library/rightmove-uk) - Unofficial API over Rightmove listings. Rightmove has no public API of its own.
 - [Gumtree API (Happy Endpoint)](https://happyendpoint.com/library/gumtree-api) - Classifieds including property, useful for the private-landlord segment that misses the big portals.
 - [Zoopla](https://developers.zoopla.co.uk/) - A developer programme exists on paper, but it has been effectively unmaintained for years, with reports of keys silently ceasing to work. Listed for completeness. Verify current status before planning around it.
